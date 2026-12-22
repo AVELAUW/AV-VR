@@ -1,0 +1,2 @@
+headset.glb: "Meta Quest 3" by Elin (https://sketchfab.com/ElinHohler), CC BY 4.0
+lib/aframe-master.js: A-Frame (MIT). lib/mindar-face-aframe.prod.js: MindAR by HiuKim Yuen (MIT)

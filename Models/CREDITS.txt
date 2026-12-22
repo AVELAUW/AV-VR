@@ -1,0 +1,4 @@
+meta_quest_3.glb
+"Meta Quest 3" by Elin (https://sketchfab.com/ElinHohler)
+License: CC BY 4.0, http://creativecommons.org/licenses/by/4.0/
+Source: https://sketchfab.com/3d-models/meta-quest-3-65a813833dc04eeeb7d33bdca58c184c
